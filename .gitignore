@@ -1,0 +1,21 @@
+# .gitignore
+
+# Environment variables (Crucial - Do NOT upload your passwords!)
+.env
+
+# Python build and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local virtual environment
+venv/
+.venv/
+
+# IDE settings (optional but recommended)
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

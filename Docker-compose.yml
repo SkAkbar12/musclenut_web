@@ -1,0 +1,11 @@
+# docker-compose.yml
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env # Loads variables from your local .env
+    volumes:
+      - .:/app # Allows code changes without rebuilding

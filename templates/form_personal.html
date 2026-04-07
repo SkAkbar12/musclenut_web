@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="form-container">
+    <div class="step-indicator">Step 1 of 3: About You</div>
+    <h2>Let's get your details</h2>
+    <p>Please fill in these mandatory fields to proceed.</p>
+
+    <form action="" method="post">
+        <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+        </div>
+
+        <div class="form-group">
+            <label for="number">Phone Number *</label>
+            <input type="number" id="number" name="number" required placeholder="9876543210">
+        </div>
+
+        <div class="form-group">
+            <label for="place">Place (Neighborhood/Area) *</label>
+            <input type="text" id="place" name="place" required placeholder="Andheri West">
+        </div>
+
+        <div style="text-align: right;">
+            <button type="submit" class="btn">Next: Shipping Address</button>
+        </div>
+    </form>
+</div>
+{% endblock %}

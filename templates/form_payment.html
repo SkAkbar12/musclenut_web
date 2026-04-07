@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="form-container">
+    <div class="step-indicator">Step 3 of 3: Payment</div>
+    <h2>Choose your preferred method</h2>
+
+    <form action="" method="post">
+        <div class="payment-options">
+            <div class="payment-method">
+                <label for="cod">
+                    <h3>Cash on Delivery</h3>
+                    <p>Pay when you receive the jar.</p>
+                </label>
+                <input type="radio" id="cod" name="payment_method" value="COD" checked required>
+            </div>
+
+            <div class="payment-method">
+                <label for="qr">
+                    <h3>Scan QR Code</h3>
+                    <p>Pay instantly via UPI.</p>
+                    <div class="qr-demo">[DEMO QR CODE]</div>
+                </label>
+                <input type="radio" id="qr" name="payment_method" value="QR_UPI" required>
+            </div>
+        </div>
+
+        <div style="text-align: right; margin-top: 30px;">
+            <button type="submit" class="btn btn-large">Place Order</button>
+        </div>
+    </form>
+</div>
+{% endblock %}

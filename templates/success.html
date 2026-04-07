@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="product-hero" style="border-top: 5px solid #2ECC71;">
+    <h1 style="color: #27AE60;">Order Confirmed!</h1>
+    <p class="build-up">
+        Thank you for choosing <strong>MuscleNut PB</strong>. Your order has been placed successfully.
+        We are processing it now and will notify you when it ships.
+    </p>
+    <p>Your Order ID is: <br><strong>{{ order_id }}</strong></p>
+    <br>
+    <a href="/" class="btn">Back to Home</a>
+</div>
+{% endblock %}
